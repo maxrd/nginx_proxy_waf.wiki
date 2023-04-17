@@ -25,8 +25,6 @@ advace 頁 請加入換成你ha ip
 
 
 
-`modsecurity on;`
-`modsecurity_rules_file /data/modsec/main.conf;`
 
 以下為ha 用, 請指到你目地ip port 
 ![1](https://user-images.githubusercontent.com/525434/232433960-dbec8c28-48e6-44a2-a2d3-0ab78c17ee08.jpg)
@@ -35,6 +33,10 @@ advace 頁 請加入換成你ha ip
 
 ![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
 
+
+
+`modsecurity on;`
+`modsecurity_rules_file /data/modsec/main.conf;`
 `location /api {`
     `proxy_pass http://192.168.31.6:8123/api;`
     `proxy_http_version 1.1;`
