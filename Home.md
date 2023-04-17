@@ -11,7 +11,7 @@ Welcome to the nginx_proxy_waf wiki!
 [說明文件](https://drive.google.com/file/d/1flgR6I0PHnLj3S8VIKd4n_ykpbmIhG44/view?usp=sharing)
 
 另以下檔案是 整個包好 pve lxc
-[pve 完整包](https://drive.google.com/file/d/1flgR6I0PHnLj3S8VIKd4n_ykpbmIhG44/view?usp=sharing)
+[pve 完整包](https://drive.google.com/file/d/1v1GVCkQ506aYJSxLu1W10vpMVI-XrlWQ/view?usp=sharing)
 docker portainer http://ip:9800
 帳號:admin
 密碼：1qaz@WSX3edc
