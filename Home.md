@@ -1,5 +1,6 @@
 Welcome to the nginx_proxy_waf wiki!
 
+寫在前頭,waf 有可能會檔掉特定行為頁面,我是有針對HA 的頁面去做測試及修改會被檔的規則,如有特定頁面被檔請照說明檔去調整規則.
 前言,大伙在做智能家庭,往往都是架服務,並沒有考慮到服務架完後,會被惡意攻擊,所以需有 WAF 網站應用防火牆
 但往往硬體式waf ,動則幾10萬-幾百萬不等,不是一舨人可支付的起,所以就有軟式 WAF
 今天小弟,將 nginx_proxy mange 和 nginx modsecurity 包在一起做為後台化,一体設定
@@ -45,6 +46,13 @@ caddy 指到 waf ip  reverse_proxy 192.168.31.2:8081
 
 
 ![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
+
+參考文獻
+[https://learnku.com/articles/62414](https://learnku.com/articles/62414)
+
+[https://www.nginx.com/blog/compiling-and-installing-modsecurity-for-open-source-nginx/](https://www.nginx.com/blog/compiling-and-installing-modsecurity-for-open-source-nginx/)
+
+
 
 
 
