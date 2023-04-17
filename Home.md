@@ -34,10 +34,6 @@ caddy 指到 waf ip  reverse_proxy 192.168.31.2:8081
 
 ![2](https://user-images.githubusercontent.com/525434/232434023-f34e3e29-a984-4406-9913-fbda3802a316.jpg)
 
-![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
-
-
-
 `modsecurity on;`
 `modsecurity_rules_file /data/modsec/main.conf;`
 `location /api {`
@@ -46,4 +42,10 @@ caddy 指到 waf ip  reverse_proxy 192.168.31.2:8081
     `proxy_set_header Upgrade $http_upgrade;`
     `proxy_set_header Connection "upgrade";`
 `}`
+
+
+![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
+
+
+
 
