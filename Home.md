@@ -25,7 +25,7 @@ http://ip:8082
 advace 頁 請加入換成你ha ip
 
 
-caddy 指到 waf ip  reverse_proxy 192.168.31.2:8081
+caddy 指到 waf ip  reverse_proxy waf ip:8081
 
 ![4](https://user-images.githubusercontent.com/525434/232436502-2c468b11-56af-4972-a7eb-b8121f452595.jpg)
 
