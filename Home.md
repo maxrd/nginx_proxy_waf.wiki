@@ -23,8 +23,11 @@ http://ip:8082
 
 advace 頁 請加入換成你ha ip
 
-`modsecurity on;`
-`modsecurity_rules_file /data/modsec/main.conf;`
+modsecurity on;
+modsecurity_rules_file /data/modsec/main.conf;
+
+以下為ha 用, 請指到你目地ip port 
+
 
 `location /api {`
     `proxy_pass http://192.168.31.6:8123/api;`
