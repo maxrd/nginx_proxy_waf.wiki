@@ -22,8 +22,6 @@ http://ip:8082
 新增ha 域名 
 指到 ha ip 8123
 
-advace 頁 請加入換成你ha ip
-
 
 caddy 指到 waf ip  reverse_proxy waf ip:8081
 
@@ -44,6 +42,7 @@ caddy 指到 waf ip  reverse_proxy waf ip:8081
     `proxy_set_header Connection "upgrade";`
 `}`
 
+advace 頁 請加入換成你ha ip
 
 ![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
 
