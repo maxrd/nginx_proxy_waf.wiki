@@ -47,6 +47,10 @@ caddy 指到 waf ip  reverse_proxy waf ip:8081
 
 ![3](https://user-images.githubusercontent.com/525434/232434067-4638b0e9-574d-4644-b39f-938985850c88.jpg)
 
+頁面測試sqlinjection 注入sql 攻擊,如報出400 401 403 就代表成功阻檔
+
+http://你的域名:port/lovelace/default_view?productid=123%20or%201=1
+
 參考文獻
 [https://learnku.com/articles/62414](https://learnku.com/articles/62414)
 
