@@ -23,13 +23,13 @@ http://ip:8082
 
 advace 頁 請加入換成你ha ip
 
-modsecurity on;
-modsecurity_rules_file /data/modsec/main.conf;
+`modsecurity on;`
+`modsecurity_rules_file /data/modsec/main.conf;`
 
-location /api {
-    proxy_pass http://192.168.31.6:8123/api;
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-}
+`location /api {`
+    `proxy_pass http://192.168.31.6:8123/api;`
+    `proxy_http_version 1.1;`
+    `proxy_set_header Upgrade $http_upgrade;`
+    `proxy_set_header Connection "upgrade";`
+`}`
 
